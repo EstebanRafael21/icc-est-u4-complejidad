@@ -3,8 +3,18 @@ public class App {
         System.out.println("Hello, World!");
 
         int[] array = new int[]{1, 2, 3, 4, 5};
+
+System.out.println("Abajo el for normal");
+
+        //FOR NORMAL
         System.out.println(array[0]);
-        System.out.println(array);
-        
+        for (int i = 0; i < array.length; i++) {
+            System.out.println(array[i]);
+        }
+        System.out.println("Abajo el for Each");
+        //FOR EACH
+        for (int i : array) {
+            System.out.println(i);
+        }
     }
 }
